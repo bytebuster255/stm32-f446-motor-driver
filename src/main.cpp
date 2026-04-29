@@ -21,8 +21,8 @@
 
 // Motor 3 
 #define ENCODER3_PIN      D8
-#define DIR3_PIN          D9
-#define PWM3_PIN          D10
+#define DIR3_PIN          D11
+#define PWM3_PIN          D12
 
 // SAĞ TARAF MOTORLARI
 // Motor 2 
